@@ -1,0 +1,78 @@
+// Split production Worker (api). Generated for multi-worker prototype. No DNS/routes.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kolaria-dashboard-api",
+  "account_id": "00000000000000000000000000000000",
+  "main": ".open-next/split-workers/api.worker.js",
+  "compatibility_date": "2026-08-19",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "enable_nodejs_process_v2",
+    "global_fetch_strictly_public",
+  ],
+  "workers_dev": true,
+  // CF rejects uploads whose encoded sourcemaps exceed 60 MiB (code 10021).
+  "upload_source_maps": false,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "kolaria-dashboard-opennext-cache",
+    },
+  ],
+  "images": {
+    "binding": "IMAGES",
+    "remote": false,
+  },
+  "observability": {
+    "enabled": true,
+  },
+  "vars": {
+    "NEXTJS_ENV": "cloudflare",
+    "NEXT_PRIVATE_MINIMAL_MODE": "1",
+    // Bundled open-next.config.mjs re-evaluates CF_WORKER_SPLIT at startup to
+    // expose config.functions.<name> to the named-function handler.
+    "CF_WORKER_SPLIT": "api",
+    // Workflow SDK world selector: Upstash world for prod (PR #7).
+    "WORKFLOW_TARGET_WORLD": "@fantasticfour/world-upstash",
+  },
+  "alias": {
+    "@cursor/sdk": "./cf-stubs/cursor-sdk.js",
+    "@cursor/sdk-c53fa6796dcdaff5": "./cf-stubs/cursor-sdk.js",
+    "sharp": "./cf-stubs/sharp.js",
+    "@resvg/resvg-js": "./cf-stubs/resvg.js",
+    "shiki": "./cf-stubs/shiki.js",
+    "shiki/bundle/web": "./cf-stubs/shiki.js",
+    "shiki/bundle/full": "./cf-stubs/shiki.js",
+    "@shikijs/transformers": "./cf-stubs/shikijs-transformers.js",
+    "@shikijs/langs": "./cf-stubs/shikijs-empty.js",
+    "@shikijs/themes": "./cf-stubs/shikijs-empty.js",
+    "@shikijs/core": "./cf-stubs/shiki.js",
+    "@shikijs/engine-oniguruma": "./cf-stubs/shikijs-empty.js",
+    "@shikijs/engine-javascript": "./cf-stubs/shikijs-empty.js",
+    "@pierre/diffs": "./cf-stubs/pierre-diffs.js",
+    "@pierre/diffs/react": "./cf-stubs/pierre-diffs.js",
+    "@pierre/theming": "./cf-stubs/shikijs-empty.js",
+    "@pierre/theme": "./cf-stubs/shikijs-empty.js",
+    "prettier": "./cf-stubs/prettier.js",
+    "prettier/standalone": "./cf-stubs/prettier.js",
+    "prettier/plugins/html": "./cf-stubs/prettier.js",
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "kolaria-dashboard-api",
+    },
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kolaria-d1",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "../../packages/db/migrations-d1",
+    },
+  ],
+}

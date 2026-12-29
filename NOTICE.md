@@ -1,0 +1,13 @@
+# Kolaria open-source notices
+
+Kolaria contains a modified version of Notra, developed by Dominik Koch and Notra contributors (upstream project: https://github.com/usenotra/notra). The Kolaria fork is independently operated by GSM MEDIA S.R.L. This attribution does not imply affiliation, endorsement or ownership of Notra's trademarks, identity or non-code material.
+
+The covered work is distributed under the GNU Affero General Public License, version 3. The complete verbatim license is in `LICENSE`. No warranty is provided except as stated in the license. Existing third-party licenses and notices, including the MIT-licensed `packages/geo` files, are preserved. Notices in the avatar geometry assets identify their upstream source and license; they remain intact. The exact upstream avatar-core and avatar-react AGPL-3.0-only source (175691ab32cefe5faec7828af62f3d50210a8eb2) and Strobi definition are included in third-party/bible-strong-avatar-lab.
+
+The original Kolaria repository records initial import on 2026-09-29 and subsequent modifications to GEO, branding, deployment and application behavior. This remediation candidate, dated 2026-12-29, changes operator and contact notices, removes disputed editorial material and testimonial images/claims, takes down the old brand-asset distribution, removes third-party consent/proxy and Raycast references, and adds a corresponding-source entry. The precise upstream fork point has not been established; the current local baseline is `2a9334b72d8fb163cf3ca24bcb4fe721f5370b7d`.
+
+The release source must correspond to the actual deployed version. The operator must supply a verified, free and signed-out download link when deploying this build. Do not equate this preparation candidate with an existing live release or a determination of licensing compliance.
+
+December 29, 2026 additional modifications: replaced public social previews and removed legacy merchandise, media, showcase and blog material; rewrote privacy/service notices for factual review; normalized public support/contact and app mentions; resolved existing build type errors; included exact upstream avatar source. Public preview raster assets are reproducible using scripts/generate-source-release-previews.py (Pillow 13.0.0, operator-supplied fonts).
+
+December 29, 2026 corrective release: removed legacy Notra raster branding and badge files; regenerated app icons, email imagery and GitHub badges with the included licensed avatar and independently generated Kolaria wordmark. Generator: apps/web/scripts/generate-kolaria-brand-assets.mjs. Original Notices and software license remain unchanged.

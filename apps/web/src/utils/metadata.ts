@@ -1,0 +1,87 @@
+export const SITE_TAGLINE = "Get recommended by AI engines.";
+
+export const SITE_TITLE = `Kolaria. ${SITE_TAGLINE}`;
+
+export const SITE_DESCRIPTION =
+  "Kolaria asks ChatGPT, Claude, Gemini and Perplexity the questions your buyers ask, tracks which AI agents read your site, and writes the content for the questions you lose.";
+
+export const DEFAULT_SOCIAL_IMAGE = {
+  url: "/og-image.png",
+  width: 1200,
+  height: 630,
+  alt: "Kolaria social preview image",
+} as const;
+
+const SOCIAL_IMAGE_WIDTH = 1200;
+const SOCIAL_IMAGE_HEIGHT = 630;
+
+export const PAGE_SOCIAL_IMAGES = {
+  features: {
+    url: "/og/features.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria features social preview image",
+  },
+  pricing: {
+    url: "/og/pricing.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria pricing social preview image",
+  },
+  changelog: {
+    url: "/og/changelog.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria changelog social preview image",
+  },
+  freeHat: {
+    url: "/og/free-hat.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria free hat social preview image",
+  },
+  contact: {
+    url: "/og/contact.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria contact social preview image",
+  },
+  brand: {
+    url: "/og/brand.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria brand assets social preview image",
+  },
+  feedbackMd: {
+    url: "/og/feedback-md.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "feedback.md social preview image",
+  },
+  mcpServer: {
+    url: "/og/mcp-server.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria MCP server social preview image",
+  },
+  ossProgram: {
+    url: "/og/oss-program.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria OSS program social preview image",
+  },
+  integrations: {
+    url: DEFAULT_SOCIAL_IMAGE.url,
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria integrations marketplace social preview image",
+  },
+  slack: {
+    url: "/og/slack.png",
+    width: SOCIAL_IMAGE_WIDTH,
+    height: SOCIAL_IMAGE_HEIGHT,
+    alt: "Kolaria Slack integration social preview image",
+  },
+} as const;
+
+export const TWITTER_HANDLE = "@kolaria";

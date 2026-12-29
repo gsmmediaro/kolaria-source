@@ -1,0 +1,52 @@
+{
+  "name": "kolaria-front-preview",
+  "account_id": "00000000000000000000000000000000",
+  "main": "src/front.js",
+  "compatibility_date": "2026-08-19",
+  "workers_dev": true,
+  "preview_urls": true,
+  // Preview routes marketing vs app paths the same way as production, but to
+  // the workers.dev previews and with the Railway origin still reachable for
+  // verification. No custom-domain routes here.
+  "vars": {
+    "APP_ORIGIN": "",
+    "FALLBACK_ORIGIN": "",
+    "ROUTE_MODE": "cf",
+  },
+  // Worker-to-worker.dev subrequests are blocked (error 1042), so marketing
+  // traffic goes through a service binding instead of a fetch to the web
+  // worker's workers.dev URL.
+  "services": [
+    {
+      "binding": "WEB_WORKER",
+      "service": "kolaria-web-preview",
+    },
+    {
+      "binding": "DASHBOARD_WORKER",
+      "service": "kolaria-dashboard-preview",
+    },
+    // Carved OpenNext function workers (CF_WORKER_SPLIT). Only the ones that
+    // are actually deployed need a binding; front.js falls through to
+    // DASHBOARD_WORKER when a group has none.
+    {
+      "binding": "ONBOARDING_WORKER",
+      "service": "kolaria-dashboard-onboarding-preview",
+    },
+    {
+      "binding": "RPC_WORKER",
+      "service": "kolaria-dashboard-rpc-preview",
+    },
+    {
+      "binding": "CHAT_WORKER",
+      "service": "kolaria-dashboard-chat-preview",
+    },
+    {
+      "binding": "WORKFLOWS_WORKER",
+      "service": "kolaria-dashboard-workflows-preview",
+    },
+    {
+      "binding": "API_WORKER",
+      "service": "kolaria-dashboard-api-preview",
+    },
+  ],
+}

@@ -1,0 +1,45 @@
+import { apiUrl, siteUrl } from "@/utils/agent-metadata";
+import { jsonResponse } from "@/utils/http";
+import { DOCS_URL } from "@/utils/urls";
+
+export function GET() {
+  return jsonResponse(
+    {
+      linkset: [
+        {
+          anchor: siteUrl(),
+          item: [
+            {
+              href: apiUrl("/openapi.json"),
+              rel: "service-desc",
+              type: "application/openapi+json",
+              title: "Kolaria Public API OpenAPI schema",
+            },
+            {
+              href: DOCS_URL,
+              rel: "service-doc",
+              type: "text/html",
+              title: "Kolaria developer documentation",
+            },
+            {
+              href: siteUrl("/auth.md"),
+              rel: "authorization-server-metadata",
+              type: "text/markdown",
+              title: "Kolaria agent authentication guide",
+            },
+            {
+              href: siteUrl("/feedback.md"),
+              rel: "feedback",
+              type: "text/markdown",
+              title: "Kolaria agent feedback guide",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      contentType:
+        'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"; charset=utf-8',
+    }
+  );
+}

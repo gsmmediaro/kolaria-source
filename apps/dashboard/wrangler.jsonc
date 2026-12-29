@@ -1,0 +1,64 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kolaria-dashboard",
+  "account_id": "00000000000000000000000000000000",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-08-19",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "enable_nodejs_process_v2",
+    "global_fetch_strictly_public",
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "kolaria-dashboard-opennext-cache",
+    },
+  ],
+  "images": {
+    "binding": "IMAGES",
+    "remote": false,
+  },
+  "observability": {
+    "enabled": true,
+  },
+  // CF rejects uploads whose encoded sourcemaps exceed 60 MiB (code 10021).
+  "upload_source_maps": false,
+  "vars": {
+    "NEXTJS_ENV": "cloudflare",
+    "NEXT_PRIVATE_MINIMAL_MODE": "1",
+    // Workflow SDK world selector: Upstash world for prod (PR #7).
+    "WORKFLOW_TARGET_WORLD": "@fantasticfour/world-upstash",
+  },
+  "alias": {
+    "@cursor/sdk": "./cf-stubs/cursor-sdk.js",
+    "@cursor/sdk-c53fa6796dcdaff5": "./cf-stubs/cursor-sdk.js",
+    "sharp": "./cf-stubs/sharp.js",
+    "@resvg/resvg-js": "./cf-stubs/resvg.js",
+  },
+  // Self-binding deadlocks wrangler dev (middleware waits on the same isolate).
+  // Re-enable for `wrangler deploy`.
+  // "services": [
+  //   { "binding": "WORKER_SELF_REFERENCE", "service": "kolaria-dashboard" }
+  // ],
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "kolaria-dashboard",
+    },
+  ],
+  // app.kolaria.com lives on kolaria-front so SPLIT_ROUTES can send
+  // `app.`-traffic /api/* to the api split worker.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kolaria-d1",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "../../packages/db/migrations-d1",
+    },
+  ],
+}

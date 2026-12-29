@@ -1,0 +1,18 @@
+{
+  "extends": "@notra/typescript-config/base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": {
+      "@notra/ai/*": ["./src/*"],
+      "@notra/ai/utils/resvg": ["./src/utils/resvg-node.ts"],
+      "#resvg": ["./src/utils/resvg-node.ts"]
+    },
+    "strictNullChecks": true,
+    "types": ["node", "bun-types/test"]
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist"]
+}

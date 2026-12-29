@@ -1,0 +1,35 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "maple",
+  "name": "Kolaria Documentation",
+  "description": "Kolaria support and documentation updates",
+  "colors": {
+    "primary": "#0E8A96",
+    "light": "#24D4DF",
+    "dark": "#1CC7D2"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Support",
+        "pages": [
+          "overview"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:gsmmedia.ro@gmail.com"
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/overview"
+    }
+  ]
+}

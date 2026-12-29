@@ -1,0 +1,23 @@
+diff --git a/dist/runtime/world.js b/dist/runtime/world.js
+index fc1342202a0673b5ddd9059fe3d1fe91be947078..44e0733baf621369b57db65a9e5e8283fa45af14 100644
+@@ -3,6 +3,7 @@
+ import { isVercelWorldTarget, resolveWorkflowTargetWorld, } from '@workflow/utils';
+ import { createLocalWorld } from '@workflow/world-local';
+ import { createVercelWorld } from '@workflow/world-vercel';
++import * as upstashWorldModule from '@fantasticfour/world-upstash';
+ const require = createRequire(join(process.cwd(), 'index.js'));
+ const WorldCache = Symbol.for('@workflow/world//cache');
+ const StubbedWorldCache = Symbol.for('@workflow/world//stubbedCache');
+@@ -45,7 +46,11 @@
+             dataDir: process.env.WORKFLOW_LOCAL_DATA_DIR,
+         });
+     }
+-    const mod = require(targetWorld);
++    // Statically-resolvable import: Workers cannot resolve a runtime-computed
++    // specifier, so bind the known world module statically.
++    const mod = targetWorld === "@fantasticfour/world-upstash"
++        ? upstashWorldModule
++        : require(targetWorld);
+     if (typeof mod === 'function') {
+         return mod();
+     }

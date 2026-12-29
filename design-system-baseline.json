@@ -1,0 +1,3021 @@
+{
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-token-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-color-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-font-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/empty-brand-identity-state.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-typography-section.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-colors-section.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-asset-edit-dialog.tsx": {
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-typography-section.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-color-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-asset-edit-dialog.tsx": {
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/button.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/button.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/modal-content.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/analysis-stepper.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-font-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/voice-selector.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/components/empty-state.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/empty-state-preview.tsx": {
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/sitemap-pages-table.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/reference-card.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/brand/identity/components/add-reference-dialog.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/motion/table/index.tsx": {
+    "shadcn(no-inline-styles)": 6
+  },
+  "apps/crack-workbench/src/utils/format-tweet-content.tsx": {
+    "shadcn(no-raw-colors)": 2
+  },
+  "apps/crack-workbench/src/components/motion/table/row-handle.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/dashboard/src/components/motion/table/index.tsx": {
+    "shadcn(no-inline-styles)": 6
+  },
+  "apps/crack-workbench/src/components/motion/table/table-column-group.tsx": {
+    "shadcn(no-inline-styles)": 4
+  },
+  "apps/crack-workbench/src/components/motion/table/table-body.tsx": {
+    "shadcn(no-inline-styles)": 3
+  },
+  "apps/crack-workbench/src/components/motion/table/table-header.tsx": {
+    "shadcn(no-inline-styles)": 9
+  },
+  "packages/email/src/emails/welcome.tsx": {
+    "shadcn(no-inline-styles)": 6
+  },
+  "packages/email/src/emails/feedback.tsx": {
+    "shadcn(no-arbitrary-values)": 26
+  },
+  "packages/email/src/emails/workflow-paused.tsx": {
+    "shadcn(no-arbitrary-values)": 10
+  },
+  "packages/email/src/emails/ai-credits-depleted.tsx": {
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "packages/email/src/emails/schedule-content-created.tsx": {
+    "shadcn(no-arbitrary-values)": 10
+  },
+  "packages/email/src/emails/daily-summary.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-inline-styles)": 70
+  },
+  "packages/email/src/components/scheduled-content-status.tsx": {
+    "shadcn(no-arbitrary-values)": 10
+  },
+  "apps/dashboard/src/components/motion/table/row-handle.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/dashboard/src/components/motion/table/table-column-group.tsx": {
+    "shadcn(no-inline-styles)": 4
+  },
+  "apps/dashboard/src/components/motion/table/table-menu.tsx": {
+    "shadcn(no-inline-styles)": 3,
+    "shadcn(no-raw-colors)": 2
+  },
+  "apps/crack-workbench/src/components/motion/table/skeleton-rows.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/motion/table/table-menu.tsx": {
+    "shadcn(no-inline-styles)": 3,
+    "shadcn(no-raw-colors)": 2
+  },
+  "apps/dashboard/src/components/motion/table/table-body.tsx": {
+    "shadcn(no-inline-styles)": 3
+  },
+  "apps/crack-workbench/src/components/motion/table/table-body-row.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/components/motion/table/table-header.tsx": {
+    "shadcn(no-inline-styles)": 9
+  },
+  "packages/email/src/components/button.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "packages/email/src/components/logo.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "packages/email/src/components/footer.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 11
+  },
+  "packages/email/src/components/title-card.tsx": {
+    "shadcn(no-inline-styles)": 20
+  },
+  "packages/email/src/components/cta-button.tsx": {
+    "shadcn(no-inline-styles)": 13
+  },
+  "apps/dashboard/src/components/motion/table/skeleton-rows.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/motion/table/table-body-row.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/components/integrations/add-google-search-console-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/empty-state.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/utils/format-tweet-content.tsx": {
+    "shadcn(no-raw-colors)": 2
+  },
+  "apps/dashboard/src/components/empty-state-preview.tsx": {
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/reference-card.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/integrations/add-repository-button.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/sitemap-pages-table.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/add-reference-dialog.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/google-search-console/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/engine-icon.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/dashboard/src/components/geo/search-console-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/charts/echarts-plot-frame.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/analytics/account-detail-view.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/evilcharts/charts/echarts-area-chart.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/crack-workbench/src/components/evilcharts/ui/echarts-legend.tsx": {
+    "shadcn(no-inline-styles)": 7,
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/crack-workbench/src/components/icons/x-verified-government-badge.tsx": {
+    "shadcn(no-raw-colors)": 1
+  },
+  "apps/crack-workbench/src/components/icons/x-verified-gold-badge.tsx": {
+    "shadcn(no-raw-colors)": 9
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/google-search-console/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/analytics/account-modal.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/competitor-modal.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/competitors/skeleton.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/engine-icon.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/crack-workbench/src/components/geo/competitor-detail-view.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/share-of-voice-brand-tag.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/geo/prompt-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/geo/prompt-engine-switcher.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/scan-model-menu.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/geo-tag-list.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/scan-preflight-dialog.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/prompt-copy-button.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/prompt-receipt-history.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/competitor-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/competitor-edit-form.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/competitor-logo.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/evilcharts/charts/echarts-bar-chart.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/analysis-stepper.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/voice-selector.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/components/integrations/add-google-search-console-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-colors-section.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/empty-brand-identity-state.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/modal-content.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/settings/organization-membership-action-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/google-search-console/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/brand/identity/components/guidelines-token-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/search-console-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/content/editor/plugins/floating-toolbar-plugin.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/automation/events/ignore-commit-patterns-field.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/content/create/format-card.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/framer-setup-guide-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/content/editor/nodes/kibo-code-block-component.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/integrations/github/account-select.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/integrations/github/select-repositories-dialog.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/components/integrations/github/repository-multi-select.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/integrations/add-repository-button.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-publishing-settings.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-repositories-section.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-directory-picker.tsx": {
+    "shadcn(no-inline-styles)": 5,
+    "shadcn(no-restyle)": 18
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-repository-actions.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-repository-row.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-webhook-settings.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/delete-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/legacy/edit-token-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/edit-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/github/github-branch-picker.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/content/editor/plugins/table-action-menu-plugin.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/wehook-setup-dialog.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/integrations/add-repository-dialog.tsx": {
+    "shadcn(no-inline-styles)": 10
+  },
+  "apps/crack-workbench/src/components/integrations/raycast-setup-guide-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/legacy/add-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/integrations/mcp-integration-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/page-client.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/integrations/add-mcp-server-dialog.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/integrations/store-integration-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/integrations/connect-store-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/integrations/add-linear-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/add-slack-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/add-granola-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/manage-store-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/charts/echarts-plot-frame.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/analytics/account-detail-view.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/icons/x-verified-government-badge.tsx": {
+    "shadcn(no-raw-colors)": 1
+  },
+  "apps/dashboard/src/components/icons/x-verified-gold-badge.tsx": {
+    "shadcn(no-raw-colors)": 9
+  },
+  "apps/dashboard/src/components/analytics/account-modal.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/google-search-console/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/competitor-modal.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/competitors/skeleton.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/share-of-voice-brand-tag.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/geo/prompt-engine-switcher.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/competitor-detail-view.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/components/geo/scan-model-menu.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/geo-tag-list.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/geo/scan-preflight-dialog.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-receipt-history.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-copy-button.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/competitor-edit-dialog.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/competitor-logo.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/competitor-edit-form.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/automation/schedules/schedule-day-picker.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/brand-identity-radio-group.tsx": {
+    "shadcn(no-restyle)": 16
+  },
+  "apps/crack-workbench/src/components/automation/schedules/create-schedule-dialog.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/linear/page-client.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/chat/integration-reference.tsx": {
+    "shadcn(no-arbitrary-values)": 6,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/crack-workbench/src/components/chat/attachment-preview.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/chat/chat-input.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "apps/crack-workbench/src/components/integrations/mcp-icon.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/components/chat-input.tsx": {
+    "shadcn(no-restyle)": 19
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/github/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/github/connect-github-dialog.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/integrations/edit-linear-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/granola/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/automation/suggestion-details-sheet.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/automation/onboarding-suggestions.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/automation/brand-voice-cell.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/automation/schedules/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/analytics/provider-icon.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/instrument/instrument-module.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(require-static-classes)": 4,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/analytics/leaderboard-card.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/analytics/range-picker.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/automation/schedules/schedule-interval-picker.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/calendar.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 22,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/automation/events/create-event-trigger-dialog.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/automation/events/trigger-switch-row.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/content/editor/plugins/draggable-block-plugin.tsx": {
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/agent-readiness/readiness-scanning-notice.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/crack-workbench/src/components/integrations/mcp-server-card.tsx": {
+    "shadcn(no-restyle)": 15
+  },
+  "apps/crack-workbench/src/components/content/github-publish-result-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/mcp/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/github/select-repositories-dialog.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/dashboard/src/components/integrations/github/account-select.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/integrations/github/repository-multi-select.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/content/editor/nodes/kibo-code-block-component.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/geo/agent-readiness/readiness-score-gauge.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/integrations/wehook-setup-dialog.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/integrations/add-repository-dialog.tsx": {
+    "shadcn(no-inline-styles)": 10
+  },
+  "apps/dashboard/src/components/integrations/mcp-integration-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/integrations/legacy/add-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/page-client.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/integrations/add-mcp-server-dialog.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/integrations/store-integration-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/integrations/connect-store-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/integrations/add-linear-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/add-slack-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/add-granola-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/github/github-repositories-section.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/manage-store-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/integrations/github/github-repository-row.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/dashboard/src/components/integrations/github/github-repository-actions.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/delete-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/legacy/edit-token-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/github/github-webhook-settings.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/integrations/edit-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/github/github-branch-picker.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/components/integrations/github/github-publishing-settings.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/automation/triggers/trigger-row-actions.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/integrations/github/github-directory-picker.tsx": {
+    "shadcn(no-inline-styles)": 5,
+    "shadcn(no-restyle)": 18
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/automation/events/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/integrations/raycast-setup-guide-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/content/editor/plugins/table-action-menu-plugin.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/geo/code-snippet.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/agent-readiness/readiness-checklist.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/slack/page-client.tsx": {
+    "shadcn(no-restyle)": 15
+  },
+  "apps/dashboard/src/components/integrations/github/connect-github-dialog.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/automation/events/trigger-switch-row.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/content/editor/plugins/draggable-block-plugin.tsx": {
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/crack-workbench/src/components/design-system/auth-flow-simulator-panel.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/analytics/provider-icon.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/analytics/range-picker.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/analytics/leaderboard-card.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/instrument/instrument-module.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(require-static-classes)": 4,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/calendar.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 22,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/brand-identity-radio-group.tsx": {
+    "shadcn(no-restyle)": 16
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/integrations/github/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/automation/schedules/schedule-interval-picker.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/content/group/group-content-types.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/automation/events/create-event-trigger-dialog.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/collection/[id]/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/content/content-skeleton-card.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/content/content-card.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/crack-workbench/src/components/dashboard/brand-topbar-identity-selector.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/automation/schedules/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/automation/events/ignore-commit-patterns-field.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/content/editor/plugins/floating-toolbar-plugin.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/settings/attachments/attachments-section.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/settings/attachments/attachment-columns.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/settings/organization-membership-action-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/content/create/format-card.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/integrations/framer-setup-guide-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/automation/events/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/chat/integration-reference.tsx": {
+    "shadcn(no-unknown-classes)": 1,
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/dashboard/src/components/chat/attachment-preview.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/integrations/mcp-icon.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/dashboard/src/components/chat-input.tsx": {
+    "shadcn(no-restyle)": 19
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/skills/[name]/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/skills/skill-delete-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/chat/chat-input.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "apps/crack-workbench/src/components/skills/skill-editor-form.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/skills/skill-detail-header.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/agent-feedback/feedback-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/components/integrations/edit-linear-integration-dialog.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/comments/comment-item.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/comments/discussion-composer.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/crack-workbench/src/components/comments/comment-replies.tsx": {
+    "shadcn(no-restyle)": 14,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/comments/comment-actions.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/agent-feedback/feedback-agent-icon.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/agent-feedback/feedback-status-icon.tsx": {
+    "shadcn(no-raw-colors)": 1
+  },
+  "apps/dashboard/src/components/automation/schedules/schedule-day-picker.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/content/content-detail-source-metadata.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/directions/direction-instrument.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/traffic-pages-card.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/automation/schedules/create-schedule-dialog.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/traffic-breakdown-card.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/geo/traffic-page-sources-cell.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-stat-delta.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-rate-sparkline.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/geo/mention-rate-card.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/crack-workbench/src/components/geo/engine-family-sheet.tsx": {
+    "shadcn(no-restyle)": 13
+  },
+  "apps/crack-workbench/src/components/geo/writer/write-section-sidebar.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/components/geo/writer/write-option-card.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/writer/write-dialog.tsx": {
+    "shadcn(no-restyle)": 15
+  },
+  "apps/crack-workbench/src/components/geo/writer/write-prompt-input.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/directions/direction-delta.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/mention-trend-agents.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/mention-trend-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/directions/prompt-results-table.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/evilcharts/charts/echarts-line-chart.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/crack-workbench/src/components/geo/directions/direction-donut.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/geo/directions/direction-cockpit.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/charts/chart-color-scope.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/evilcharts/charts/echarts-pie-chart.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/crack-workbench/src/components/geo/directions/direction-leaderboard.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/crack-workbench/src/app/design-system/geo-gaps/prototype-answer-sheet.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/automation/schedules/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/automation/suggestion-details-sheet.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/automation/onboarding-suggestions.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/components/automation/brand-voice-cell.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/granola/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/agent-readiness/readiness-scanning-notice.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/competitors/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/competitors-table.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/geo-range-picker.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-csv-import-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-placement-badge.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 13
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/shelf-space/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-ticket-badge.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-member-avatar.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-due-date-field.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-ticket-assignee-card.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-view-toggle.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-toolbar.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-table.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-board.tsx": {
+    "shadcn(no-inline-styles)": 8,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/shelf/shelf-add-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/ai/chat-tool-block/tool-output-chart.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/personas/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/persona-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 22
+  },
+  "apps/crack-workbench/src/components/geo/persona-profile-editor.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-answer-search.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 15
+  },
+  "apps/crack-workbench/src/components/geo/persona-activity-card.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/components/content/recommendations-section.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/content/content-detail-toolbar.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/content/post-social-intent-button.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/content/post-social-button.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/content/social-account-selector.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/content/add-reference-control.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/linkedin-post.tsx": {
+    "shadcn(no-inline-styles)": 16,
+    "shadcn(no-raw-colors)": 2,
+    "shadcn(no-restyle)": 21
+  },
+  "apps/crack-workbench/src/components/twitter-post.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 24,
+    "shadcn(no-inline-styles)": 15
+  },
+  "apps/crack-workbench/src/components/ai/chat-activity-group.tsx": {
+    "shadcn(no-restyle)": 10,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/crack-workbench/src/components/content/content-chat-activity-panel.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/ai/chat-tool-block.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 20
+  },
+  "apps/crack-workbench/src/components/onboarding/competitor-search-content.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/agent-feedback/feedback-setup-dialog.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/agent-feedback/feedback-setup.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/components/content/content-detail-main-document.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/content/content-plan-view.tsx": {
+    "shadcn(no-arbitrary-values)": 6,
+    "shadcn(no-restyle)": 15
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/github/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/slack/page-client.tsx": {
+    "shadcn(no-restyle)": 15
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/linear/page-client.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/code-snippet.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/agent-readiness/readiness-checklist.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/agent-readiness/readiness-score-gauge.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/sidebar-brand-header.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/sidebar-label.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/integrations/integrations-view.tsx": {
+    "shadcn(no-arbitrary-values)": 56
+  },
+  "apps/web/src/components/integrations/integration-card.tsx": {
+    "shadcn(no-arbitrary-values)": 21,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/sidebar-project-switcher.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/web/src/components/integrations/integration-logo.tsx": {
+    "shadcn(no-inline-styles)": 6,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/integrations/featured-integration-card.tsx": {
+    "shadcn(no-arbitrary-values)": 22
+  },
+  "apps/web/src/components/integrations/integration-banner.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/web/src/components/deferred-dithering.tsx": {
+    "shadcn(no-inline-styles)": 3
+  },
+  "apps/crack-workbench/src/components/analytics/cursor-tooltip.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/components/analytics/connect-accounts-buttons.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 11,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/crack-workbench/src/components/analytics/posting-performance-card.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/geo/purpose-badge.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/citations-table.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/traffic-provider-legend.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/geo/traffic-purpose-cell.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/crack-workbench/src/components/geo/traffic-sources-group.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 4
+  },
+  "apps/crack-workbench/src/components/geo/traffic-source-sheet.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/geo/traffic-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/api-keys/api-key-reveal-field.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/geo/geo-ingest-setup.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/prompts/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/conversation-results-dialog.tsx": {
+    "shadcn(no-restyle)": 13
+  },
+  "apps/crack-workbench/src/components/geo/prompt-add-dialog.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/prompt-keyword-textarea.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-raw-colors)": 5
+  },
+  "apps/crack-workbench/src/components/geo/scan-answer-sheet.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/geo/prompts-table.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(require-static-classes)": 3
+  },
+  "apps/crack-workbench/src/components/geo/prompt-saved-views-menu.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/prompt-badges.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/prompts/skeleton.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/prompt-suggestion-sheet.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/geo/prompt-suggestions.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/brand-sentiment-card.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/geo/sentiment-summary.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/sentiment-score.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/sentiment-themes-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/sentiment-results-table.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/engine-rate-table.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/journeys-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/what-changed-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/language-performance-card.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/journey-path-pill.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/journey-path-tree.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/geo/journey-detail-sheet.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/crack-workbench/src/components/analytics/chart-legend.tsx": {
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/automation/triggers/trigger-row-actions.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/journey-group-sheet.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/automation/events/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/write/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/writer/brief-history.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/settings/notification-toggle-row.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/crack-workbench/src/components/settings/panes/notifications-pane.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/analytics/followers-card.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/analytics/top-posts-card.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/analytics/impressions-share-card.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/design-system/auth-flow-simulator-panel.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/content/group/group-content-types.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/collection/[id]/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/content/content-skeleton-card.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/content/content-card.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-placement-badge.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/shelf-space/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 13
+  },
+  "apps/dashboard/src/components/comments/comment-item.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/comments/comment-replies.tsx": {
+    "shadcn(no-restyle)": 14,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/comments/comment-actions.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/comments/discussion-composer.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-ticket-badge.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-member-avatar.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-due-date-field.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/traffic-breakdown-card.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-ticket-assignee-card.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-view-toggle.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-toolbar.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-table.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-add-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/shelf/shelf-board.tsx": {
+    "shadcn(no-inline-styles)": 8,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/competitors/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/geo-range-picker.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/nav-mode-primary-action.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(require-static-classes)": 6
+  },
+  "apps/dashboard/src/components/geo/competitors-table.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/geo-csv-import-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/dashboard/onboarding-agent-banner.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/github/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/nav-recent-content-item.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/automation/schedules/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/settings/attachments/attachment-columns.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/logs/log-status-badge.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/settings/organization-details-card.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/design-system/auth-flow-playground.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/settings/attachments/attachments-section.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/integrations/mcp/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/integrations/mcp-server-card.tsx": {
+    "shadcn(no-restyle)": 15
+  },
+  "apps/crack-workbench/src/components/dashboard/dashboard-shell.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/components/dashboard/header.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 16
+  },
+  "apps/crack-workbench/src/components/dashboard/content-topbar-title.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/dashboard/sidebar-toggle.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/dashboard/nav-user.tsx": {
+    "shadcn(no-restyle)": 21,
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 2
+  },
+  "apps/crack-workbench/src/components/dashboard/chat-topbar-title.tsx": {
+    "shadcn(no-restyle)": 14
+  },
+  "apps/crack-workbench/src/components/dashboard/feedback-popover.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/dashboard-agent-button.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/dashboard/nav-list.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/dashboard/app-sidebar.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/dashboard/collapsible-nav-group.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/nav-mode-switch.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/billing/credit-topup-modal.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/billing/credit-topup-content.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/dashboard/org-selector.tsx": {
+    "shadcn(no-restyle)": 29,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/content/github-publish-result-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/dashboard/brand-topbar-identity-selector.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/crack/severity-badge.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/design-system/geo-gaps/prototype-answer-sheet.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/crack-workbench/src/components/onboarding/competitor-search.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/onboarding/competitors/competitors-form.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/directions/direction-instrument.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/geo/traffic-pages-card.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/traffic-page-sources-cell.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-stat-delta.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-rate-sparkline.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/geo/engine-family-sheet.tsx": {
+    "shadcn(no-restyle)": 13
+  },
+  "apps/dashboard/src/components/geo/mention-rate-card.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/dashboard/src/components/geo/writer/write-section-sidebar.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/components/geo/writer/write-dialog.tsx": {
+    "shadcn(no-restyle)": 15
+  },
+  "apps/dashboard/src/components/geo/writer/write-option-card.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/writer/write-prompt-input.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/directions/direction-delta.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/geo/mention-trend-agents.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/geo/mention-trend-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/directions/direction-cockpit.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/geo/directions/prompt-results-table.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/geo/directions/direction-donut.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/charts/chart-color-scope.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/geo/directions/direction-leaderboard.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/crack-workbench/src/components/content/create-content-button.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/content/editors/linkedin-editor.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/content-activity-card.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/skills/[name]/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/skills/skill-delete-dialog.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/skills/skill-editor-form.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/skills/skill-detail-header.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/dashboard/dashboard-agent-panel.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/chat/chat-suggestions.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/content/content-detail-source-metadata.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/geo/gap-detail-sheet.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/crack-workbench/src/components/command-palette/command-palette.tsx": {
+    "shadcn(no-restyle)": 8,
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/crack-workbench/src/components/geo/search-gap-detail.tsx": {
+    "shadcn(no-restyle)": 10,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/agent-feedback/feedback-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/gaps-table.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/share-of-voice-brands-dialog.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/billing/usage-alerts-section.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/settings/delete-account-dialog.tsx": {
+    "shadcn(no-restyle)": 20
+  },
+  "apps/crack-workbench/src/components/content/editors/twitter-editor.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/onboarding/competitor-search-content.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/content/recommendations-section.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/content/content-detail-toolbar.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/content/post-social-intent-button.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/content/social-account-selector.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/content/post-social-button.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/content/add-reference-control.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/linkedin-post.tsx": {
+    "shadcn(no-inline-styles)": 16,
+    "shadcn(no-raw-colors)": 2,
+    "shadcn(no-restyle)": 21
+  },
+  "apps/dashboard/src/components/twitter-post.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 24,
+    "shadcn(no-inline-styles)": 15
+  },
+  "apps/dashboard/src/components/content/content-chat-activity-panel.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/ai/chat-activity-group.tsx": {
+    "shadcn(no-restyle)": 10,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/dashboard/src/components/content/content-detail-main-document.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/settings/organizations-section.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/ai/chat-tool-block.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 20
+  },
+  "apps/crack-workbench/src/components/settings/panes/appearance-pane.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/content/content-plan-view.tsx": {
+    "shadcn(no-arbitrary-values)": 6,
+    "shadcn(no-restyle)": 15
+  },
+  "apps/dashboard/src/components/agent-feedback/feedback-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/components/agent-feedback/feedback-agent-icon.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/skills/page-client.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/agent-feedback/feedback-status-icon.tsx": {
+    "shadcn(no-raw-colors)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/automation/events/loading.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/content/collections-view.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(require-static-classes)": 3
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/content/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/purpose-badge.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/geo/citations-table.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/traffic-provider-legend.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/app/design-system/perplexity/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 12,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/traffic-purpose-cell.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/dashboard/src/components/geo/traffic-sources-group.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 4
+  },
+  "apps/dashboard/src/components/geo/traffic-source-sheet.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/components/geo/traffic-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/api-keys/api-key-reveal-field.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/components/geo/geo-ingest-setup.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/app/onboarding/visibility/visibility-form.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/agent-feedback/feedback-setup-dialog.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/components/agent-feedback/feedback-setup.tsx": {
+    "shadcn(no-restyle)": 8
+  },
+  "apps/crack-workbench/src/app/design-system/claude-chat/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 16,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/ai/chat-tool-block/tool-output-chart.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/personas/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/persona-detail-dialog.tsx": {
+    "shadcn(no-restyle)": 22
+  },
+  "apps/dashboard/src/components/geo/persona-profile-editor.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-answer-search.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 15
+  },
+  "apps/dashboard/src/components/geo/persona-activity-card.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/crack-workbench/src/components/chat/user-message-actions.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/members/invite-member-popover.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/app/(site)/(blog)/blog/author/[slug]/opengraph-image.tsx": {
+    "shadcn(no-inline-styles)": 47
+  },
+  "apps/dashboard/src/components/analytics/chart-legend.tsx": {
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/billing/usage-breakdown-chart.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/crack-workbench/src/components/content/create/event-row.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/crack-workbench/src/components/content/create/step-activity.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/prompts/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/conversation-results-dialog.tsx": {
+    "shadcn(no-restyle)": 13
+  },
+  "apps/dashboard/src/components/geo/prompt-add-dialog.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-keyword-textarea.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-raw-colors)": 5
+  },
+  "apps/dashboard/src/components/geo/scan-answer-sheet.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/geo/prompts-table.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(require-static-classes)": 3
+  },
+  "apps/dashboard/src/components/geo/prompt-saved-views-menu.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-badges.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-suggestions.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/prompts/skeleton.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/prompt-suggestion-sheet.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/content/create-content-dialog.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/integrations/integration-card.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/brand-sentiment-card.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/geo/sentiment-summary.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/sentiment-score.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/sentiment-results-table.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/geo/sentiment-themes-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/chat/page-client.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/geo/journeys-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/language-performance-card.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/engine-rate-table.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/what-changed-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/journey-path-pill.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/journey-path-tree.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/geo/journey-detail-sheet.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/crack-workbench/src/components/settings/dev-sample-data-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/journey-group-sheet.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/crack-workbench/src/components/onboarding/org-logo-field.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/crack-workbench/src/app/onboarding/workspace/workspace-form.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/web/src/app/(site)/(changelog)/changelog/[name]/[slug]/page.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-unknown-classes)": 2
+  },
+  "apps/crack-workbench/src/components/dashboard/sidebar-onboarding.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/table-of-contents.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/dashboard/src/components/design-system/auth-flow-playground.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/geo/geo-answer-actions.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/settings/organization-details-card.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/geo/geo-prompt-answer-thread.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/crack-workbench/src/components/content/editors/image-editor.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/api-keys/loading.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/crack-workbench/src/components/billing/credit-summary-cards.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/api-keys/permission-selector.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/components/dashboard/sidebar-toggle.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/components/dashboard/content-topbar-title.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/dashboard/nav-user.tsx": {
+    "shadcn(no-restyle)": 21,
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 2
+  },
+  "apps/dashboard/src/components/dashboard/header.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 16
+  },
+  "apps/dashboard/src/components/dashboard/dashboard-shell.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/components/dashboard/chat-topbar-title.tsx": {
+    "shadcn(no-restyle)": 14
+  },
+  "apps/dashboard/src/components/dashboard/feedback-popover.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/dashboard/dashboard-agent-button.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/dashboard/nav-list.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/dashboard/app-sidebar.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/dashboard/collapsible-nav-group.tsx": {
+    "shadcn(no-restyle)": 4,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/dashboard/nav-mode-switch.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/dashboard/nav-mode-primary-action.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(require-static-classes)": 6
+  },
+  "apps/dashboard/src/components/dashboard/nav-recent-content-item.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/billing/credit-topup-modal.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/dashboard/sidebar-label.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/analytics/cursor-tooltip.tsx": {
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/dashboard/src/components/billing/credit-topup-content.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/dashboard/org-selector.tsx": {
+    "shadcn(no-restyle)": 29,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/logs/log-status-badge.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/analytics/posting-performance-card.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/analytics/connect-accounts-buttons.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 11,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/dashboard/src/components/dashboard/sidebar-project-switcher.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/brand/KolariaMark.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/crack-workbench/src/components/billing/credit-activity.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/settings/panes/general-pane.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/analytics/followers-card.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/analytics/top-posts-card.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/analytics/impressions-share-card.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/crack-workbench/src/components/billing/plan-card.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/settings/panes/billing-pane.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/settings/notification-toggle-row.tsx": {
+    "shadcn(no-restyle)": 7
+  },
+  "apps/dashboard/src/components/settings/panes/notifications-pane.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/skeleton.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/geo/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-setup-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/settings/settings-modal-nav.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/dashboard/onboarding-agent-banner.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/members/invitation-actions.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/analytics/account-filter.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/analytics/summary-stats.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/analytics/analytics-shell.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/members/member-actions.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/iris/iris-start-state.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/iris/iris-running-state.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/app/design-system/chatgpt/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/components/billing/geo-upgrade-dialog.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/billing/credit-usage-chart.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/geo/project-delete-section.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/onboarding/competitor-search.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/onboarding/competitors/competitors-form.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/crack-workbench/src/app/(auth-public)/reset-password/page.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/billing/usage-alerts-section.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/dashboard/create-org-modal.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/crack-workbench/src/components/dashboard/chat-history-nav.tsx": {
+    "shadcn(no-restyle)": 19
+  },
+  "apps/web/src/app/(site)/(changelog)/changelog/notra/[slug]/page.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/settings/delete-account.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/settings/privacy-section.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/settings/chat-section.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/app/design-system/opencode/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 8
+  },
+  "apps/crack-workbench/src/components/settings/profile-section.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/write/page-client.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/writer/brief-history.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/content/editors/linkedin-editor.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/dashboard/sidebar-upgrade.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/share-of-voice-chart.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/dashboard/content-activity-card.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/ai/blog-changelog-preview.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/feedback-md/feedback-md-siblings-table.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/app/(dashboard)/[slug]/api-keys/page.tsx": {
+    "shadcn(no-restyle)": 32
+  },
+  "apps/web/src/components/landing/marquee-logos/databuddy-logo.tsx": {
+    "shadcn(no-raw-colors)": 4
+  },
+  "apps/web/src/components/integrations/integration-tools-grid.tsx": {
+    "shadcn(no-arbitrary-values)": 18
+  },
+  "apps/dashboard/src/components/agent-feedback/feedback-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/geo/share-of-voice-brands-dialog.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/crack-workbench/src/components/content/create-post-dialog.tsx": {
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/dashboard/src/components/geo/gap-detail-sheet.tsx": {
+    "shadcn(no-restyle)": 9
+  },
+  "apps/dashboard/src/components/geo/search-gap-detail.tsx": {
+    "shadcn(no-restyle)": 10,
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/components/geo/gaps-table.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/marketing-assets/loop-video.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/components/marketing-assets/hero-video-carousel.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-unknown-classes)": 2
+  },
+  "apps/web/src/components/feedback-md/feedback-md-command-tabs.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/web/src/components/feedback-md/feedback-md-file-preview.tsx": {
+    "shadcn(no-arbitrary-values)": 10,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/components/feedback-md/feedback-md-copy-button.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/auth/testimonial-carousel.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-raw-colors)": 1
+  },
+  "apps/web/src/components/feedback-md/feedback-md-terminal-demo.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/components/integrations/slack/slack-feature-list.tsx": {
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/integrations/slack/slack-thread-card.tsx": {
+    "shadcn(no-arbitrary-values)": 15,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/web/src/components/integrations/slack/slack-draft-card.tsx": {
+    "shadcn(no-arbitrary-values)": 14
+  },
+  "apps/crack-workbench/src/app/design-system/claude/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/crack-workbench/src/app/design-system/gemini/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 11,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/content/collections-view.tsx": {
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(require-static-classes)": 3
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/content/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/content/create-content-button.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/chat/chat-suggestions.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/settings/panes/appearance-pane.tsx": {
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/command-palette/command-palette.tsx": {
+    "shadcn(no-restyle)": 8,
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/dashboard/src/components/dashboard/dashboard-agent-panel.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/crack-workbench/src/components/logs/log-details-sheet.tsx": {
+    "shadcn(no-restyle)": 11
+  },
+  "apps/crack-workbench/src/components/logs/log-filters.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/web/src/components/mcp-use-cases/use-case-category-pill.tsx": {
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "apps/dashboard/src/components/content/editors/twitter-editor.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/onboarding/visibility/visibility-form.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/chat/user-message-actions.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/app/design-system/codex/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/dashboard/src/components/settings/organizations-section.tsx": {
+    "shadcn(no-restyle)": 11,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/integrations/integration-author-meta.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/design-system/claude-chat/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 16,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/components/integrations/integration-detail-view.tsx": {
+    "shadcn(no-arbitrary-values)": 37
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/skills/page-client.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/settings/dev-sample-data-card.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/members/invite-member-popover.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/auth/auth-wordmark.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/auth/auth-brand-panel.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/onboarding/account-menu.tsx": {
+    "shadcn(no-restyle)": 11
+  },
+  "apps/dashboard/src/components/content/create/event-row.tsx": {
+    "shadcn(require-static-classes)": 1
+  },
+  "apps/dashboard/src/app/design-system/perplexity/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 12,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/components/mcp-use-cases/use-case-prompt-block.tsx": {
+    "shadcn(no-arbitrary-values)": 31
+  },
+  "apps/dashboard/src/components/content/create/step-activity.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/web/src/components/mcp-use-cases/use-case-tool-icon.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/crack-workbench/src/components/settings/settings-modal.tsx": {
+    "shadcn(no-restyle)": 14,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/integrations/integration-card.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/geo-scan-schedule.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-language-picker.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/crack-workbench/src/components/geo/geo-settings-form.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/crack-workbench/src/components/geo/geo-engine-picker.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/content/create-content-dialog.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/chat/page-client.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/dashboard/src/components/settings/delete-account-dialog.tsx": {
+    "shadcn(no-restyle)": 20
+  },
+  "apps/crack-workbench/src/components/geo/geo-upgrade-gate.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/api-keys/loading.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-answer-actions.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/geo/geo-prompt-answer-thread.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/web/src/app/(site)/(blog)/blog/[slug]/opengraph-image.tsx": {
+    "shadcn(no-inline-styles)": 48
+  },
+  "apps/dashboard/src/components/onboarding/org-logo-field.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/dashboard/src/app/onboarding/workspace/workspace-form.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/dashboard/src/components/analytics/account-filter.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/analytics/summary-stats.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/analytics/analytics-shell.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/billing/credit-summary-cards.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/content/editors/image-editor.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/api-keys/permission-selector.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/components/dashboard/sidebar-onboarding.tsx": {
+    "shadcn(no-restyle)": 5,
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/integrations/slack/slack-cta-banner.tsx": {
+    "shadcn(no-arbitrary-values)": 17
+  },
+  "apps/dashboard/src/components/billing/usage-breakdown-chart.tsx": {
+    "shadcn(no-restyle)": 6
+  },
+  "apps/dashboard/src/app/design-system/opencode/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 8
+  },
+  "apps/dashboard/src/components/settings/delete-account.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/settings/privacy-section.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/settings/chat-section.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/settings/settings-modal-nav.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/settings/profile-section.tsx": {
+    "shadcn(no-restyle)": 10
+  },
+  "apps/dashboard/src/components/billing/credit-activity.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/dashboard/src/components/settings/panes/general-pane.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/members/invitation-actions.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/members/member-actions.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/settings/panes/billing-pane.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/billing/plan-card.tsx": {
+    "shadcn(require-static-classes)": 1,
+    "shadcn(no-restyle)": 1
+  },
+  "apps/web/src/components/feedback-md/feedback-md-principles.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/web/src/components/mcp-use-cases/use-case-detail-view.tsx": {
+    "shadcn(no-arbitrary-values)": 34
+  },
+  "apps/web/src/components/mcp-use-cases/use-case-card.tsx": {
+    "shadcn(no-arbitrary-values)": 18
+  },
+  "apps/dashboard/src/components/iris/iris-start-state.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/iris/iris-running-state.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/content/create-post-dialog.tsx": {
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/web/src/app/not-found.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/dashboard/src/components/billing/credit-usage-chart.tsx": {
+    "shadcn(no-restyle)": 5
+  },
+  "apps/web/src/components/changelog-timeline.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/changelog-featured-entry.tsx": {
+    "shadcn(no-arbitrary-values)": 10
+  },
+  "apps/web/src/components/changelog-row.tsx": {
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/web/src/components/changelog-page-header.tsx": {
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/skeleton.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/geo/page-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-setup-empty.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/contributors/activity-card.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/components/contributors/sponsors.tsx": {
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "apps/web/src/components/contributors/section-header.tsx": {
+    "shadcn(no-arbitrary-values)": 7
+  },
+  "apps/web/src/components/contributors/notra-ai-callout.tsx": {
+    "shadcn(no-arbitrary-values)": 16
+  },
+  "apps/web/src/components/contributors/contributors-grid.tsx": {
+    "shadcn(no-arbitrary-values)": 8,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/components/contributors/issue-list.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/contributors/activity-row.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/components/contributors/pull-request-list.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/auth/testimonial-carousel.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/ip-checker/crawler-agent-tag.tsx": {
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "apps/web/src/components/ip-checker/ip-check-result-card.tsx": {
+    "shadcn(no-arbitrary-values)": 33
+  },
+  "apps/dashboard/src/components/geo/project-delete-section.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/dashboard/create-org-modal.tsx": {
+    "shadcn(no-restyle)": 4
+  },
+  "apps/dashboard/src/components/dashboard/chat-history-nav.tsx": {
+    "shadcn(no-restyle)": 19
+  },
+  "apps/web/src/components/integrations/integration-modal.tsx": {
+    "shadcn(no-restyle)": 32,
+    "shadcn(no-arbitrary-values)": 43
+  },
+  "apps/web/src/components/feedback-md/feedback-md-adopters.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/dashboard/src/app/(auth-public)/reset-password/page.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/components/billing/geo-upgrade-dialog.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/design-system/chatgpt/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/app/layout.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/web/src/components/feedback-md/feedback-md-upsell.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/app/(site)/(blog)/blog/author/[slug]/page.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/crack-workbench/src/components/ai/twitter-preview.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/blog-post-card.tsx": {
+    "shadcn(no-arbitrary-values)": 8
+  },
+  "apps/web/src/components/blog-author-avatar.tsx": {
+    "shadcn(no-inline-styles)": 3
+  },
+  "apps/web/src/app/(site)/features/marketing/assets/page.tsx": {
+    "shadcn(no-arbitrary-values)": 14
+  },
+  "apps/web/src/components/marketing-hero-wash.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/components/landing/cta-banner.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/dashboard/src/components/geo/share-of-voice-chart.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/crack-workbench/src/app/design-system/page-client.tsx": {
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 37,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/web/src/components/feedback-md/feedback-md-anatomy.tsx": {
+    "shadcn(no-arbitrary-values)": 12,
+    "shadcn(no-unknown-classes)": 3
+  },
+  "apps/dashboard/src/app/(dashboard)/[slug]/api-keys/page.tsx": {
+    "shadcn(no-restyle)": 32
+  },
+  "apps/dashboard/src/components/ai/blog-changelog-preview.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/feedback-md/feedback-md-section.tsx": {
+    "shadcn(no-arbitrary-values)": 7
+  },
+  "apps/crack-workbench/src/components/ai/linkedin-preview.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/mcp-use-cases/use-cases-browser.tsx": {
+    "shadcn(no-arbitrary-values)": 28
+  },
+  "apps/dashboard/src/components/dashboard/sidebar-upgrade.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/app/design-system/claude/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/components/html-to-figma/html-export-shell.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/web/src/components/html-to-figma/html-export-tool.tsx": {
+    "shadcn(no-restyle)": 20,
+    "shadcn(no-raw-colors)": 10,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/app/design-system/gemini/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 11,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/components/html-to-figma/html-preview.tsx": {
+    "shadcn(no-inline-styles)": 5
+  },
+  "apps/web/src/components/html-to-figma/html-code-editor.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-language-picker.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/web/src/components/contact/contact-developer-note.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/web/src/components/integrations/console-form-mock.tsx": {
+    "shadcn(no-arbitrary-values)": 110,
+    "shadcn(no-unknown-classes)": 3
+  },
+  "apps/web/src/components/ip-checker/crawler-lists-table.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/components/landing/answer-example-section.tsx": {
+    "shadcn(no-restyle)": 16,
+    "shadcn(require-static-classes)": 2,
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/crack-workbench/src/app/onboarding/pricing-client.tsx": {
+    "shadcn(no-restyle)": 1,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/logs/log-details-sheet.tsx": {
+    "shadcn(no-restyle)": 11
+  },
+  "apps/dashboard/src/components/logs/log-filters.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/app/design-system/codex/page-client.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/components/feedback-md/feedback-md-steps.tsx": {
+    "shadcn(no-arbitrary-values)": 7
+  },
+  "apps/web/src/components/integrations/slack/slack-hero.tsx": {
+    "shadcn(no-arbitrary-values)": 23
+  },
+  "apps/web/src/components/landing/features-card-traffic.tsx": {
+    "shadcn(no-restyle)": 17,
+    "shadcn(require-static-classes)": 4
+  },
+  "apps/web/src/components/landing/mock-frame.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/onboarding/account-menu.tsx": {
+    "shadcn(no-restyle)": 11
+  },
+  "apps/dashboard/src/components/auth/auth-brand-panel.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/landing/features-card-engines.tsx": {
+    "shadcn(no-restyle)": 18,
+    "shadcn(require-static-classes)": 4
+  },
+  "apps/dashboard/src/components/geo/geo-scan-schedule.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-settings-form.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/dashboard/src/components/geo/geo-engine-picker.tsx": {
+    "shadcn(no-restyle)": 2,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/feedback-md/feedback-md-faq.tsx": {
+    "shadcn(no-raw-colors)": 2,
+    "shadcn(no-unknown-classes)": 2,
+    "shadcn(no-arbitrary-values)": 7
+  },
+  "apps/dashboard/src/components/settings/settings-modal.tsx": {
+    "shadcn(no-restyle)": 14,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/integrations/console-callout.tsx": {
+    "shadcn(no-arbitrary-values)": 17
+  },
+  "apps/web/src/components/feedback-md/feedback-md-hero.tsx": {
+    "shadcn(no-arbitrary-values)": 14
+  },
+  "apps/web/src/components/threads/inline-editable.tsx": {
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/web/src/components/threads/sortable-thread-post.tsx": {
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 3,
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/landing/testimonials-section.tsx": {
+    "shadcn(no-arbitrary-values)": 17
+  },
+  "apps/web/src/app/(site)/contributors/opengraph-image.tsx": {
+    "shadcn(no-inline-styles)": 47
+  },
+  "apps/web/src/components/contact/contact-form-success.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/dashboard/src/components/geo/geo-upgrade-gate.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/dashboard/src/components/marketing/home-landing.tsx": {
+    "shadcn(no-arbitrary-values)": 7
+  },
+  "apps/web/src/components/landing/answer-example-demo.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/app/(site)/twitter-thread-creator/page.tsx": {
+    "shadcn(no-arbitrary-values)": 4
+  },
+  "apps/web/src/components/landing/share-of-voice-rows.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-restyle)": 13,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/web/src/components/ip-checker/ip-check-notice.tsx": {
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/ip-checker/animated-height.tsx": {
+    "shadcn(no-arbitrary-values)": 2,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/web/src/components/ip-checker/ip-checker-tool.tsx": {
+    "shadcn(no-restyle)": 18,
+    "shadcn(no-arbitrary-values)": 18
+  },
+  "apps/crack-workbench/src/app/connect/linkedin/page.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/components/landing/features-card-gaps.tsx": {
+    "shadcn(no-restyle)": 13,
+    "shadcn(require-static-classes)": 4
+  },
+  "apps/web/src/utils/showcase-icons.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/web/src/components/showcase-overview-grid.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/components/contact/contact-resources.tsx": {
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/web/src/components/mcp/mcp-use-cases-callout.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/components/merch/merch-hero-callouts.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/dashboard/src/components/ai/linkedin-preview.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/app/(site)/mcp/use-cases/[slug]/page.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/landing/citation-rows.tsx": {
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-restyle)": 26,
+    "shadcn(no-raw-colors)": 1,
+    "shadcn(no-unknown-classes)": 2
+  },
+  "apps/dashboard/src/components/ai/twitter-preview.tsx": {
+    "shadcn(no-restyle)": 7,
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/components/pricing-comparison-table.tsx": {
+    "shadcn(no-arbitrary-values)": 33
+  },
+  "apps/dashboard/src/app/onboarding/pricing-client.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/web/src/components/landing/pricing-section.tsx": {
+    "shadcn(no-arbitrary-values)": 40,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/app/(site)/(blog)/blog/[slug]/page.tsx": {
+    "shadcn(no-raw-colors)": 6,
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/web/src/components/blog-pagination-card.tsx": {
+    "shadcn(no-restyle)": 6,
+    "shadcn(no-arbitrary-values)": 3,
+    "shadcn(no-raw-colors)": 2
+  },
+  "apps/web/src/components/blog-copy-article.tsx": {
+    "shadcn(no-restyle)": 12
+  },
+  "apps/web/src/components/blog-post-author-card.tsx": {
+    "shadcn(no-raw-colors)": 4
+  },
+  "apps/dashboard/src/app/design-system/page-client.tsx": {
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-restyle)": 37,
+    "shadcn(require-static-classes)": 2
+  },
+  "apps/web/src/components/blog-post-toc.tsx": {
+    "shadcn(no-unknown-classes)": 2,
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-inline-styles)": 1,
+    "shadcn(no-raw-colors)": 2
+  },
+  "apps/web/src/components/landing/features-section.tsx": {
+    "shadcn(no-arbitrary-values)": 17
+  },
+  "apps/web/src/app/(site)/integrations/[id]/page.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/app/(site)/integrations/slack/page.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/merch/merch-cta-banner.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/components/mcp/mcp-terminal-demo.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/components/contact/contact-email.tsx": {
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/web/src/components/contributors/skeleton.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/web/src/components/landing/hero-headline.tsx": {
+    "shadcn(no-arbitrary-values)": 11
+  },
+  "apps/web/src/components/navbar.tsx": {
+    "shadcn(no-arbitrary-values)": 49,
+    "shadcn(no-raw-colors)": 7,
+    "shadcn(no-unknown-classes)": 10,
+    "shadcn(no-inline-styles)": 2,
+    "shadcn(no-restyle)": 10
+  },
+  "apps/web/src/components/landing/logo-marquee.tsx": {
+    "shadcn(no-arbitrary-values)": 4,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/web/src/components/landing/hero-section.tsx": {
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/web/src/components/contact/contact-form.tsx": {
+    "shadcn(no-arbitrary-values)": 21,
+    "shadcn(no-restyle)": 59
+  },
+  "apps/web/src/app/(site)/(legal)/privacy/page.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/app/(site)/integrations/page.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/mcp/mcp-command-tabs.tsx": {
+    "shadcn(no-restyle)": 2
+  },
+  "apps/dashboard/src/app/connect/linkedin/page.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/components/landing/faq-section.tsx": {
+    "shadcn(no-raw-colors)": 2,
+    "shadcn(no-unknown-classes)": 2,
+    "shadcn(no-arbitrary-values)": 16
+  },
+  "apps/web/src/components/merch/merch-gallery.tsx": {
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/merch/merch-tweets.tsx": {
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/app/(site)/mcp/use-cases/page.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/mcp/mcp-tools-grid.tsx": {
+    "shadcn(no-arbitrary-values)": 17
+  },
+  "apps/web/src/components/references-preview.tsx": {
+    "shadcn(no-arbitrary-values)": 2
+  },
+  "apps/web/src/app/(site)/(legal)/terms/page.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/app/(site)/(legal)/legal/page.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "packages/email/src/emails/contact.tsx": {
+    "shadcn(no-arbitrary-values)": 13
+  },
+  "apps/web/src/components/brand-color-swatch.tsx": {
+    "shadcn(no-unknown-classes)": 2,
+    "shadcn(no-inline-styles)": 1
+  },
+  "apps/web/src/components/navbar-mobile-menu.tsx": {
+    "shadcn(no-raw-colors)": 5,
+    "shadcn(no-arbitrary-values)": 24,
+    "shadcn(no-restyle)": 11
+  },
+  "apps/web/src/app/(site)/(blog)/blog/page.tsx": {
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/brand-asset-card.tsx": {
+    "shadcn(no-arbitrary-values)": 1,
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/components/integration-orbit.tsx": {
+    "shadcn(no-arbitrary-values)": 1
+  },
+  "apps/web/src/components/merch/merch-specs.tsx": {
+    "shadcn(no-arbitrary-values)": 25
+  },
+  "apps/web/src/components/not-found-numeral.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 1,
+    "shadcn(no-inline-styles)": 6
+  },
+  "packages/email/src/emails/oss-application.tsx": {
+    "shadcn(no-arbitrary-values)": 24,
+    "shadcn(no-inline-styles)": 2
+  },
+  "apps/web/src/components/merch/merch-claim.tsx": {
+    "shadcn(no-arbitrary-values)": 32
+  },
+  "apps/web/src/app/(site)/ip-checker/page.tsx": {
+    "shadcn(no-arbitrary-values)": 9
+  },
+  "apps/web/src/app/(site)/oss-program/page.tsx": {
+    "shadcn(no-arbitrary-values)": 6
+  },
+  "apps/web/src/app/(site)/feedback-md/page.tsx": {
+    "shadcn(no-arbitrary-values)": 3
+  },
+  "apps/web/src/app/(site)/mcp/page.tsx": {
+    "shadcn(no-arbitrary-values)": 5
+  },
+  "apps/web/src/components/merch/merch-hero.tsx": {
+    "shadcn(no-arbitrary-values)": 23
+  },
+  "apps/web/src/app/(site)/(legal)/layout.tsx": {
+    "shadcn(no-arbitrary-values)": 5,
+    "shadcn(no-unknown-classes)": 2
+  },
+  "apps/web/src/components/footer-section.tsx": {
+    "shadcn(no-arbitrary-values)": 29
+  },
+  "apps/web/src/components/theme-toggle.tsx": {
+    "shadcn(no-restyle)": 3
+  },
+  "apps/web/src/app/marketing/chat/route.tsx": {
+    "shadcn(no-raw-colors)": 3,
+    "shadcn(no-inline-styles)": 138
+  },
+  "apps/web/src/app/(site)/features/page.tsx": {
+    "shadcn(no-arbitrary-values)": 27
+  },
+  "apps/web/src/components/activity-feed.tsx": {
+    "shadcn(no-restyle)": 1
+  },
+  "apps/web/src/app/(site)/free-hat/page.tsx": {
+    "shadcn(no-unknown-classes)": 1
+  },
+  "apps/web/src/components/mcp/mcp-hero.tsx": {
+    "shadcn(no-arbitrary-values)": 14
+  },
+  "apps/web/src/app/(site)/brand/page.tsx": {
+    "shadcn(no-arbitrary-values)": 6,
+    "shadcn(no-raw-colors)": 1
+  },
+  "apps/web/src/app/(site)/about/page.tsx": {
+    "shadcn(no-arbitrary-values)": 7
+  },
+  "apps/web/src/app/(site)/agent/page.tsx": {
+    "shadcn(no-arbitrary-values)": 14
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kolaria-web",
+  "account_id": "00000000000000000000000000000000",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-08-19",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "enable_nodejs_process_v2",
+    "global_fetch_strictly_public",
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "kolaria-web-opennext-cache",
+    },
+  ],
+  "observability": {
+    "enabled": true,
+  },
+  "vars": {
+    "NEXTJS_ENV": "cloudflare",
+    "NEXT_PRIVATE_MINIMAL_MODE": "1",
+  },
+  "alias": {
+    "sharp": "./cf-stubs/sharp.js",
+  },
+  // Cutover shape: kolaria.com marketing paths land here through the front
+  // router Worker; no direct custom-domain route on this worker until the
+  // front worker is live.
+}

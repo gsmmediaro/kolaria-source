@@ -1,0 +1,12 @@
+{
+  "extends": "@notra/typescript-config/base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strictNullChecks": true,
+    "types": ["node", "bun-types/test"]
+  },
+  "include": ["src", "tests"],
+  "exclude": ["node_modules"]
+}

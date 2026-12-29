@@ -1,0 +1,386 @@
+import { runTx, withSerialized } from "@notra/db/d1/exec";
+import { db } from "@notra/db/drizzle";
+import { members, organizations } from "@notra/db/schema";
+import {
+  deleteWithTransfersSchema,
+  organizationMembershipActionSchema,
+} from "@notra/schemas/dashboard/api-params";
+import { and, count, eq, inArray, ne } from "drizzle-orm";
+import { Effect } from "effect";
+
+import { deleteAutumnCustomer } from "@/lib/billing/delete-autumn-customer";
+import {
+  deleteOrganizationFromWorkOS,
+  removeMembershipFromWorkOS,
+  updateMembershipRoleInWorkOS,
+} from "@/lib/organizations/workos-sync";
+import { authorizedProcedure } from "@/lib/orpc/base";
+import {
+  deleteOrganizationChatFiles,
+  deleteOrganizationFiles,
+  deleteUserFiles,
+} from "@/lib/upload/cleanup";
+import type {
+  NextOwnerCandidate,
+  OwnedOrganizationSummary,
+} from "@/types/user";
+
+import { badRequest, forbidden, notFound } from "../utils/errors";
+
+export const userRouter = {
+  organizations: {
+    listOwned: authorizedProcedure.handler(async ({ context }) => {
+      const ownedMemberships = await db.query.members.findMany({
+        where: and(
+          eq(members.userId, context.user.id),
+          eq(members.role, "owner")
+        ),
+        with: {
+          organizations: true,
+        },
+      });
+
+      if (ownedMemberships.length === 0) {
+        return { ownedOrganizations: [] };
+      }
+
+      const organizationIds = ownedMemberships.map(
+        (membership) => membership.organizationId
+      );
+      const [memberCountRows, ownerCandidates] = await Promise.all([
+        db
+          .select({
+            count: count(),
+            organizationId: members.organizationId,
+          })
+          .from(members)
+          .where(inArray(members.organizationId, organizationIds))
+          .groupBy(members.organizationId),
+        db.query.members.findMany({
+          columns: {
+            organizationId: true,
+            role: true,
+          },
+          where: and(
+            inArray(members.organizationId, organizationIds),
+            ne(members.userId, context.user.id)
+          ),
+          with: {
+            users: {
+              columns: {
+                email: true,
+                id: true,
+                name: true,
+              },
+            },
+          },
+        }),
+      ]);
+
+      const memberCounts = new Map(
+        memberCountRows.map((row) => [row.organizationId, row.count])
+      );
+      const candidatesByOrganization = new Map<string, NextOwnerCandidate>();
+
+      for (const candidate of ownerCandidates) {
+        const current = candidatesByOrganization.get(candidate.organizationId);
+        if (
+          !current ||
+          (current.role !== "admin" && candidate.role === "admin")
+        ) {
+          candidatesByOrganization.set(candidate.organizationId, {
+            email: candidate.users.email,
+            id: candidate.users.id,
+            name: candidate.users.name,
+            role: candidate.role,
+          });
+        }
+      }
+
+      const ownedOrganizations: OwnedOrganizationSummary[] =
+        ownedMemberships.map((membership) => {
+          const org = membership.organizations;
+
+          return {
+            heardAboutNotraOther: org.heardAboutNotraOther,
+            heardAboutNotraSource: org.heardAboutNotraSource,
+            id: org.id,
+            logo: org.logo,
+            memberCount: memberCounts.get(org.id) ?? 0,
+            name: org.name,
+            nextOwnerCandidate: candidatesByOrganization.get(org.id) ?? null,
+            slug: org.slug,
+          };
+        });
+
+      return { ownedOrganizations };
+    }),
+  },
+  membership: {
+    applyAction: authorizedProcedure
+      .input(organizationMembershipActionSchema)
+      .handler(async ({ context, input }) => {
+        let shouldCleanupDeletedOrganization = false;
+
+        const result = await withSerialized(
+          db,
+          `membership-action:${context.user.id}`,
+          async (tx) => {
+            const membership = await tx.query.members.findFirst({
+              columns: {
+                id: true,
+                role: true,
+              },
+              where: and(
+                eq(members.organizationId, input.organizationId),
+                eq(members.userId, context.user.id)
+              ),
+            });
+
+            if (!membership) {
+              throw forbidden("You are not a member of this organization");
+            }
+
+            const [membershipCountResult] = await tx
+              .select({ count: count() })
+              .from(members)
+              .where(eq(members.userId, context.user.id));
+
+            const membershipCount = membershipCountResult?.count ?? 0;
+
+            if (membershipCount <= 1) {
+              throw badRequest("You must keep at least one organization");
+            }
+
+            if (input.action === "delete") {
+              if (membership.role !== "owner") {
+                throw forbidden(
+                  "Only organization owners can delete organizations"
+                );
+              }
+
+              const organization = await tx.query.organizations.findFirst({
+                columns: { workosOrgId: true },
+                where: eq(organizations.id, input.organizationId),
+              });
+
+              await tx
+                .delete(organizations)
+                .where(eq(organizations.id, input.organizationId));
+
+              shouldCleanupDeletedOrganization = true;
+
+              return {
+                action: "delete" as const,
+                success: true,
+                workosOrgId: organization?.workosOrgId ?? null,
+              };
+            }
+
+            if (membership.role === "owner") {
+              throw badRequest(
+                "Organization owners cannot leave directly. Delete the organization instead."
+              );
+            }
+
+            await tx
+              .delete(members)
+              .where(
+                and(
+                  eq(members.organizationId, input.organizationId),
+                  eq(members.userId, context.user.id)
+                )
+              );
+
+            return {
+              action: "leave" as const,
+              success: true,
+            };
+          }
+        );
+
+        if (result.action === "delete") {
+          await Effect.runPromise(
+            deleteOrganizationFromWorkOS(result.workosOrgId)
+          );
+        } else {
+          await Effect.runPromise(
+            removeMembershipFromWorkOS(input.organizationId, context.user.id)
+          );
+        }
+
+        if (shouldCleanupDeletedOrganization) {
+          await Promise.all([
+            deleteOrganizationFiles(input.organizationId).catch((error) => {
+              console.error(
+                `[Delete Org] Failed to cleanup R2 files for ${input.organizationId}:`,
+                error
+              );
+            }),
+            deleteOrganizationChatFiles(input.organizationId).catch((error) => {
+              console.error(
+                `[Delete Org] Failed to cleanup chat files for ${input.organizationId}:`,
+                error
+              );
+            }),
+            deleteAutumnCustomer(input.organizationId).catch((error) => {
+              console.error(
+                `[Delete Org] Failed to cancel Autumn subscription for ${input.organizationId}:`,
+                error
+              );
+            }),
+          ]);
+        }
+
+        return result;
+      }),
+  },
+  deleteWithTransfers: authorizedProcedure
+    .input(deleteWithTransfersSchema)
+    .handler(async ({ context, input }) => {
+      const organizationsToCleanup: string[] = [];
+
+      for (const transfer of input.transfers) {
+        const outcome = await withSerialized(
+          db,
+          `membership-transfer:${transfer.orgId}:${context.user.id}`,
+          async (tx) => {
+            const membership = await tx.query.members.findFirst({
+              where: and(
+                eq(members.organizationId, transfer.orgId),
+                eq(members.userId, context.user.id),
+                eq(members.role, "owner")
+              ),
+            });
+
+            if (!membership) {
+              throw forbidden(
+                `You are not the owner of organization ${transfer.orgId}`
+              );
+            }
+
+            if (transfer.action === "transfer") {
+              let newOwner = await tx.query.members.findFirst({
+                where: and(
+                  eq(members.organizationId, transfer.orgId),
+                  ne(members.userId, context.user.id),
+                  eq(members.role, "admin")
+                ),
+              });
+
+              if (!newOwner) {
+                newOwner = await tx.query.members.findFirst({
+                  where: and(
+                    eq(members.organizationId, transfer.orgId),
+                    ne(members.userId, context.user.id)
+                  ),
+                });
+              }
+
+              if (!newOwner) {
+                throw badRequest(
+                  `No other members to transfer ownership to for organization ${transfer.orgId}`
+                );
+              }
+
+              // Promote + remove must commit together on D1.
+              await runTx(tx, async (w) => {
+                await w
+                  .update(members)
+                  .set({ role: "owner" })
+                  .where(eq(members.id, newOwner.id));
+
+                await w
+                  .delete(members)
+                  .where(
+                    and(
+                      eq(members.organizationId, transfer.orgId),
+                      eq(members.userId, context.user.id)
+                    )
+                  );
+              });
+
+              return {
+                kind: "transfer" as const,
+                newOwnerUserId: newOwner.userId,
+              };
+            }
+
+            const existingOrganization = await tx.query.organizations.findFirst(
+              {
+                columns: { id: true, workosOrgId: true },
+                where: eq(organizations.id, transfer.orgId),
+              }
+            );
+
+            if (!existingOrganization) {
+              throw notFound(`Organization ${transfer.orgId} not found`);
+            }
+
+            await tx
+              .delete(organizations)
+              .where(eq(organizations.id, transfer.orgId));
+
+            organizationsToCleanup.push(transfer.orgId);
+
+            return {
+              kind: "delete" as const,
+              workosOrgId: existingOrganization.workosOrgId,
+            };
+          }
+        );
+
+        if (outcome.kind === "transfer") {
+          await Effect.runPromise(
+            updateMembershipRoleInWorkOS(
+              transfer.orgId,
+              outcome.newOwnerUserId,
+              "owner"
+            )
+          );
+          await Effect.runPromise(
+            removeMembershipFromWorkOS(transfer.orgId, context.user.id)
+          );
+        } else {
+          await Effect.runPromise(
+            deleteOrganizationFromWorkOS(outcome.workosOrgId)
+          );
+        }
+      }
+
+      await Promise.all(
+        organizationsToCleanup.flatMap((orgId) => [
+          deleteOrganizationFiles(orgId).catch((error) => {
+            console.error(
+              `[Delete Org] Failed to cleanup R2 files for ${orgId}:`,
+              error
+            );
+          }),
+          deleteOrganizationChatFiles(orgId).catch((error) => {
+            console.error(
+              `[Delete Org] Failed to cleanup chat files for ${orgId}:`,
+              error
+            );
+          }),
+          deleteAutumnCustomer(orgId).catch((error) => {
+            console.error(
+              `[Delete Org] Failed to cancel Autumn subscription for ${orgId}:`,
+              error
+            );
+          }),
+        ])
+      );
+
+      await deleteUserFiles(context.user.id).catch((error) => {
+        console.error(
+          `[Delete User] Failed to cleanup R2 files for user ${context.user.id}:`,
+          error
+        );
+      });
+
+      return {
+        message: "Organizations processed. You can now delete your account.",
+        success: true,
+      };
+    }),
+};

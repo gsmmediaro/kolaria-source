@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Production front router for kolaria.com. Deploy only at cutover GO.
+  // Rollback is one wrangler vars change: ROUTE_MODE=railway.
+  "name": "kolaria-front",
+  "account_id": "00000000000000000000000000000000",
+  "main": "src/front.js",
+  "compatibility_date": "2026-08-19",
+  "vars": {
+    // Until the dashboard worker ships under the size gate, app traffic
+    // proxies to the Railway origin. Then flip APP_ORIGIN to the
+    // DASHBOARD_WORKER service binding below (binding wins over the var).
+    "APP_ORIGIN": "",
+    "FALLBACK_ORIGIN": "",
+    // Used by /.well-known/oauth-protected-resource (RFC 9728 metadata).
+    "APP_URL": "https://kolaria.com",
+    "ROUTE_MODE": "cf",
+  },
+  "services": [
+    { "binding": "WEB_WORKER", "service": "kolaria-web" },
+    // 6-way dashboard split (Phase B). front.js SPLIT_ROUTES dispatches
+    // /onboarding /rpc /api/chat-groups /api/workflows + other /api/* to the
+    // carved workers; everything else app-side hits DASHBOARD_WORKER.
+    { "binding": "DASHBOARD_WORKER", "service": "kolaria-dashboard" },
+    {
+      "binding": "ONBOARDING_WORKER",
+      "service": "kolaria-dashboard-onboarding",
+    },
+    { "binding": "RPC_WORKER", "service": "kolaria-dashboard-rpc" },
+    { "binding": "CHAT_WORKER", "service": "kolaria-dashboard-chat" },
+    { "binding": "WORKFLOWS_WORKER", "service": "kolaria-dashboard-workflows" },
+    { "binding": "API_WORKER", "service": "kolaria-dashboard-api" },
+  ],
+  // Optional secrets/vars (leave unset to match today's Railway behavior):
+  //   OPENAI_APPS_CHALLENGE_TOKEN  -> /.well-known/openai-apps-challenge
+  //   OAUTH_ISSUER_URL             -> authorization_servers in the RFC 9728 doc
+  "routes": [
+    { "pattern": "kolaria.com/*", "zone_name": "kolaria.com" },
+    { "pattern": "www.kolaria.com/*", "zone_name": "kolaria.com" },
+    // app.* must terminate here (not on kolaria-dashboard) so SPLIT_ROUTES
+    // also applies to app-traffic /api/* -> API_WORKER. Route pattern, not
+    // custom_domain: the proxied CNAME stays in place and a proxied route
+    // wins at the edge without touching zone DNS.
+    { "pattern": "app.kolaria.com/*", "zone_name": "kolaria.com" },
+  ],
+}

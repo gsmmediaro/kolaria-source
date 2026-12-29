@@ -1,0 +1,17 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: {
+    template: "%s - Kolaria",
+    default: "Dashboard",
+  },
+};
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  // The proxy gates the session; the [slug] layout checks membership and bans.
+  return children;
+}

@@ -1,0 +1,29 @@
+import { Add01Icon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { Kbd } from "@notra/ui/components/ui/kbd";
+
+import { Button } from "@/components/button";
+import { PageContainer } from "@/components/layout/container";
+import { PageHeading } from "@/components/layout/page-heading";
+
+import { SchedulePageSkeleton } from "./skeleton";
+
+export default function Loading() {
+  return (
+    <PageContainer className="flex flex-1 flex-col gap-4 py-4 md:gap-6 md:py-6">
+      <div className="w-full space-y-6 px-4 lg:px-6">
+        <PageHeading
+          description="Configure cron schedules that run daily, weekly, or monthly"
+          title="Schedules"
+        >
+          <Button className="gap-1.5">
+            <HugeiconsIcon className="size-4" icon={Add01Icon} />
+            Create Schedule
+            <Kbd className="ml-1 hidden sm:inline-flex">C</Kbd>
+          </Button>
+        </PageHeading>
+        <SchedulePageSkeleton />
+      </div>
+    </PageContainer>
+  );
+}

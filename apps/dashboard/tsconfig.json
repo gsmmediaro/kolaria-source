@@ -1,0 +1,27 @@
+{
+  "extends": "@notra/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": ".cache/typecheck.tsbuildinfo",
+    "strict": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["node", "bun-types/test", "react", "react-dom"]
+  },
+  "include": [
+    "next-env.d.ts",
+    "next.config.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "../../packages/ui/src/hooks/use-controllable-state.ts"
+  ],
+  "exclude": ["node_modules"]
+}

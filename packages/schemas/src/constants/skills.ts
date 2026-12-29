@@ -1,0 +1,6 @@
+export {
+  SKILL_CONTENT_MAX_LENGTH,
+  SKILL_DESCRIPTION_MAX_LENGTH,
+  SKILL_NAME_MAX_LENGTH,
+  SKILL_NAME_REGEX,
+} from "@notra/ai/constants/skills";

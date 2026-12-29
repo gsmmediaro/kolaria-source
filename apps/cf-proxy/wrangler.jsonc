@@ -1,0 +1,10 @@
+{
+  "name": "kolaria-origin-proxy",
+  "account_id": "00000000000000000000000000000000",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-19",
+  "routes": [
+    { "pattern": "kolaria.com/*", "zone_name": "kolaria.com" },
+    { "pattern": "www.kolaria.com/*", "zone_name": "kolaria.com" }
+  ]
+}

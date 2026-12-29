@@ -1,0 +1,12 @@
+.git
+.open-next
+.wrangler
+**/.next
+**/.open-next
+**/.wrangler
+**/node_modules
+apps/crack-workbench
+apps/dashboard/.wrangler
+*.log
+node_modules
+.git

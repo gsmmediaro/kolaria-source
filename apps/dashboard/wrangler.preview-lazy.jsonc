@@ -1,0 +1,64 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Preview-only LAZY worker: custom split-module deployment experiment.
+  // Deployed with --no-bundle; modules are uploaded typed per rules below.
+  "name": "kolaria-dashboard-preview",
+  "account_id": "00000000000000000000000000000000",
+  "main": ".open-next/lazy-deploy/worker-entry.mjs",
+  "compatibility_date": "2026-08-19",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "enable_nodejs_process_v2",
+    "global_fetch_strictly_public"
+  ],
+  "workers_dev": true,
+  "preview_urls": true,
+  "upload_source_maps": false,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "kolaria-dashboard-opennext-cache"
+    }
+  ],
+  "images": {
+    "binding": "IMAGES",
+    "remote": false
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NEXTJS_ENV": "cloudflare",
+    "NEXT_PRIVATE_MINIMAL_MODE": "1"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "kolaria-dashboard-preview"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kolaria-d1-preview",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "../../packages/db/migrations-d1"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "6c66aa914659427eaa3efd10fcfee93f",
+      "localConnectionString": "postgres://postgres:oracle@localhost:5433/oracle"
+    }
+  ],
+  "rules": [
+    { "type": "ESModule", "globs": ["**/*.mjs"] },
+    { "type": "CommonJS", "globs": ["**/*.cjs", "**/*.js"] },
+    { "type": "Text", "globs": ["**/*.json"] }
+  ]
+}

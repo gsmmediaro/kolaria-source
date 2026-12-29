@@ -1,0 +1,65 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "src/app/design-system/**/page.dev.tsx",
+    "src/app/design-system/layout.dev.tsx",
+    "scripts/*.ts",
+    "tests/fixtures/*.fixture.{ts,tsx}",
+    "src/**/*.test.{ts,tsx}",
+    "tests/**/*.test.{ts,tsx}",
+    "scripts/*.mjs"
+  ],
+  "paths": {
+    "@/*": ["./src/*"]
+  },
+  "ignoreDependencies": [
+    "@ai-sdk/code-mode",
+    "@ai-sdk/devtools",
+    "critters",
+    "tailwindcss",
+    // file:cf-stubs/undici shadows real undici resolution for webpack
+    // externals (require("undici") in emitted page/route bundles).
+    "undici"
+  ],
+  // Cloudflare/OpenNext scaffolding is referenced by the wrangler build, not
+  // the Next graph, so knip reports it as unused. See chore/cloudflare-*.
+  "ignore": [
+    "cf-stubs/**",
+    "open-next.config.ts",
+    "logger.mjs",
+    "register-disk-snippet-*.mjs"
+  ],
+  "ignoreIssues": {
+    "src/app/(dashboard)/**/constants/**/*.ts": ["exports"],
+    "src/components/**/*.tsx": ["types"],
+    "src/components/content/content-card.tsx": ["exports"],
+    "src/components/content/editor/markdown-transformers.ts": ["exports"],
+    "src/components/dashboard/content-activity-card.tsx": ["exports"],
+    "src/constants/**/*.ts": ["exports", "types"],
+    "src/lib/auth/organization.ts": ["exports"],
+    "src/lib/billing/**/*.ts": ["exports", "types"],
+    "src/lib/databuddy.ts": ["exports"],
+    "src/lib/hooks/**/*.ts": ["exports"],
+    // i18n-shim exports a next-intl-compatible surface; some helpers have no
+    // importer yet but stay for API parity.
+    "src/lib/i18n-shim.ts": ["exports"],
+    "src/lib/orpc/routers/**/*.ts": ["exports", "types"],
+    "src/lib/orpc/client.ts": ["types"],
+    "src/lib/services/**/*.ts": ["exports", "types"],
+    "src/lib/upload/**/*.ts": ["exports"],
+    "src/lib/utils/local-storage.ts": ["exports"],
+    "src/lib/webhooks/**/*.ts": ["exports"],
+    "src/types/**/*.ts": ["exports", "types"],
+    "src/utils/**/*.ts": ["exports", "types"],
+    "src/utils/**/*.tsx": ["exports", "types"],
+    "src/components/charts/**/*.{ts,tsx}": ["exports", "types"],
+    "src/components/evilcharts/**/*.{ts,tsx}": ["exports", "types"],
+    "src/components/motion/**/*.{ts,tsx}": ["exports", "types"],
+    "src/lib/ease.ts": ["exports", "types"],
+    "src/lib/geo-ingest/**/*.ts": ["exports", "types"],
+    "src/lib/geo-shelf/preview.ts": ["exports"],
+    "src/lib/analytics/posthog-lazy.ts": ["exports"],
+    "src/lib/content/image-export.ts": ["exports"],
+    "src/lib/i18n-shim.ts": ["exports"]
+  }
+}
